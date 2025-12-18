@@ -1,0 +1,24 @@
+print('bugun sening kuning')
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
